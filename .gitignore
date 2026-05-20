@@ -1,2 +1,5 @@
 # Ignore generated datasets
 data_folder/
+
+#Ignore datagen
+datagen
